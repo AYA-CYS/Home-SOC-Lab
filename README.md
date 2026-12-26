@@ -6,7 +6,7 @@ A hands-on cybersecurity lab for practicing system administration, network secur
 
 | Part | Topic | Status |
 |---|---|---|
-| 1 | Lab Foundation: VMware, Active Directory, Windows Server and Windows 10 Client | ✅ Completed ([read the report](SOC_Home_Lab_Part1_Lab_Foundation.pdf)) |
+| 1 | Lab Foundation: VMware, Active Directory, Windows Server and Windows 10 Client | ✅ Completed |
 | 2 | Group Policy, Auditing and Monitoring | ⏳ Next |
 | 3 | Vulnerability Assessment and Security Tools | 🗓️ Planned |
 | 4 | SOC Operations and Blue Team Practices | 🗓️ Planned |
